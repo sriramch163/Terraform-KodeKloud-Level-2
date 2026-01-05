@@ -1,0 +1,2 @@
+terraform state list
+terraform apply -replace="aws_instance.server"
